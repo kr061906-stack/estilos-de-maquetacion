@@ -1,0 +1,26 @@
+.gris {
+    color: rgb(255, 255, 255); 
+    background-color: rgb(90, 90, 90); 
+    border: 10px solid rgb(90, 90, 90);
+   
+
+    padding: 10px;
+}
+
+.grises {
+    color: rgb(0, 0, 0); 
+    background-color: rgb(255, 0, 106);
+    margin: 5px;
+    padding: 10px;
+    border: 5px solid rgb(255, 0, 106);
+    border-radius: 20px;
+}
+
+.negrito {
+    color: rgb(0, 0, 0); 
+    background-color: rgb(199, 199, 199);
+    border: 2px solid black ;
+    margin: 5px;
+    padding: 10px;
+    
+}

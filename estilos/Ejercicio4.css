@@ -1,0 +1,22 @@
+.morado {
+    color: rgb(255, 255, 255); 
+    background-color: rgb(140, 0, 255); 
+    border: 10px solid rgb(140, 0, 255);
+   
+
+    padding: 10px;
+}
+
+.amarillo {
+    color: rgb(0, 0, 0); 
+    background-color: rgb(255, 166, 0);
+    margin: 5px;
+    padding: 10px;
+    border: 5px solid rgb(255, 166, 0);
+    border-radius: 20px;
+}
+
+.imagensena {
+    padding: 10px;
+
+}
